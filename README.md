@@ -29,3 +29,17 @@ Full project source is in `stellar-roundpot.zip` in this repository.
 ## Team
 
 Ibrahim
+
+
+## Run it
+
+```bash
+git clone https://github.com/dreamberry-ibrahim/stellar-roundpot.git
+cd stellar-roundpot
+unzip stellar-roundpot.zip
+cargo test   # contract tests: 7/7 passing
+```
+
+Then deploy/invoke the Soroban contract on Stellar testnet with the Stellar CLI, or inspect the live testnet deployment and payout transaction linked above.
+
+DoraHacks build: https://dorahacks.io/build/55293
